@@ -1,0 +1,13 @@
+{
+  "name": "aviator-demo-premium",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Independent virtual-only crash demo with live admin dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
